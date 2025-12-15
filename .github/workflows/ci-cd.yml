@@ -38,5 +38,5 @@ jobs:
 
       - name: Push Docker image
         run: |
-          docker tag web <nelson2002>/web:latest
-          docker push <nelson2002>/web:latest
+          docker tag web Crucitomm/web:latest
+          docker push Crucitomm/web:latest
